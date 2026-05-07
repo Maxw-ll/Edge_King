@@ -1,0 +1,16 @@
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local user data (display settings + save game write here when running)
+*.tmp
